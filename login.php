@@ -12,7 +12,6 @@ if (isset($_POST['login'])) {
     $student = $stmt->fetch();
 
     if ($student && password_verify($password, $student['password_hash'])) {
-        // Set session variables
         $_SESSION['logged_in'] = true;
         $_SESSION['student_id'] = $student['student_id'];
         $_SESSION['name'] = $student['full_name'];
