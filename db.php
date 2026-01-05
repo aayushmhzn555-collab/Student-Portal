@@ -1,9 +1,15 @@
 <?php 
 
+// $server = 'localhost';
+// $username = 'root';
+// $password = '';
+// $database = 'herald_db';
+
+// Update these variables with your ONLINE server credentials if needed
 $server = 'localhost';
-$username = 'root';
-$password = '';
-$database = 'herald_db';
+$username = 'np03cs4a240029';
+$password = '32X0mtKUE8';
+$database = 'np03cs4a240029';
 
 try {
     $options = [
@@ -18,7 +24,7 @@ try {
         $password,
         $options
     );
-    echo "<h3 style='color:green;'>Database Connected Successfully!</h3>";
+    
 
 } catch (PDOException $e) {
     die("Connection Failed: " . $e->getMessage());
